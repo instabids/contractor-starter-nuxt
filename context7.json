@@ -1,0 +1,13 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Contractor & Home-Project Starter (Nuxt 3 + Vue 3)",
+  "description": "MIT Nuxt 3 + Vue 3 + TypeScript static starter with keyless zero-cookie home-project calculators (credit=off default) and 47 bilingual Open Home Quote Standard (OHQS v1) scope forms. Maintained by InstaBids Labs, Inc.",
+  "folders": ["components"],
+  "excludeFolders": ["node_modules", ".nuxt", ".output"],
+  "rules": [
+    "Keep credit='off' by default on CalculatorEmbed and use rel='nofollow noopener noreferrer' on optional attribution or external instabids.ai links.",
+    "Keep telemetry: false in nuxt.config.ts and never add analytics or cookies.",
+    "Resolve OHQS v1 conditional questions locally in memory using @ohqs/schema and prune hidden answers before JSON export.",
+    "Never invent prices, labor rates, or cost estimates in calculators or scope forms."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "instabids-contractor-starter-nuxt",
+  "version": "1.0.0",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "description": "MIT Nuxt 3 + Vue 3 + TypeScript static starter for residential contractors and homeowner portals, pre-wired with keyless zero-cookie sizing calculators (credit=off default) and 47 bilingual Open Home Quote Standard (OHQS v1) scope forms.",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "typecheck": "nuxt typecheck",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@ohqs/schema": "https://github.com/instabids/open-home-quote-standard/releases/download/v1.1.0/ohqs-schema-1.1.0.tgz",
+    "nuxt": "^3.16.0",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.2",
+    "vue-tsc": "^2.2.8"
+  }
+}
